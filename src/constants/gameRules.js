@@ -1,0 +1,16 @@
+export const GAME_RULES = [
+  'Le plus petit chiffre perd sauf 1.',
+  "Si un joueur fait 1, il relance et boit le nombre de gorgées indiqué sur le dé.",
+  'Si tout le monde fait le même chiffre sauf une personne, cette personne boit.',
+  "S'il y a une suite parfaite sans doublons, tout le monde boit une gorgée.",
+  "Si un joueur fait 6, il dit qui veut mon six puis distribue 2 gorgées.",
+  "Avant de lancer son dé, le joueur doit dire top à la vachette ou top à la vaben.",
+  'Si Antoine fait 6, Marine boit une gorgée.',
+  'Si un joueur fait tomber son dé, il boit 5 gorgées.',
+  'Si un joueur triche, il boit son verre cul sec.',
+  "Si un joueur relance trop tôt, il boit une gorgée.",
+  'Si la règle 1 perd avec un chiffre >= 4, le joueur boit 2 gorgées.',
+  'Si tout le monde fait le même chiffre, tout le monde boit ce chiffre.',
+  'Les pauses sont limitées, accord collectif nécessaire.',
+  "Pour quitter une partie, il faut finir son verre ou poser ses couilles sur la table.",
+];
